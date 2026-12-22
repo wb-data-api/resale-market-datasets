@@ -1,0 +1,11 @@
+week_id,captured_date,production_id,event_name,event_date,venue,city,min_price_usd,median_price_usd,ticket_count,price_change_pct
+2026-w52,2026-12-22,7432210,Denver Nuggets at Los Angeles Lakers,2026-12-23 19:00:00,Crypto.com Arena,Los Angeles,73.12,227.0,1876,1.34
+2026-w52,2026-12-22,7752022,UFC Fight Night Parking,2027-01-16 16:01:00,American Airlines Center - TX Parking,Dallas,13.0,,,0.0
+2026-w52,2026-12-22,7432211,Denver Nuggets at Los Angeles Lakers Parking,2026-12-23 19:01:00,Crypto.com Arena Parking,Los Angeles,18.0,,,0.0
+2026-w52,2026-12-22,7532697,Whiskey Glasses - A Tribute to Morgan Wallen Parking,2026-12-30 20:30:00,Amos Southend Parking,Charlotte,24.0,,,0.0
+2026-w52,2026-12-22,7431702,Utah Jazz at New York Knicks Parking,2026-12-23 19:31:00,Madison Square Garden Parking,New York,31.0,,,0.0
+2026-w52,2026-12-22,7831617,Whiskey Friends - Tribute to Morgan Wallen,2027-01-09 20:00:00,Joes Live Rosemont,Rosemont,33.0,,,0.0
+2026-w52,2026-12-22,7927594,Back To The Start - A Tribute To Coldplay Parking,2027-01-02 19:01:00,Bowstring Pizza and Brewyard - Wilmington Parking,Wilmington,42.0,,,0.0
+2026-w52,2026-12-22,7927593,Back To The Start - A Tribute To Coldplay,2027-01-02 19:00:00,Bowstring - Wilmington,Wilmington,57.0,,,0.0
+2026-w52,2026-12-22,7752021,UFC Fight Night,2027-01-16 16:00:00,American Airlines Center - TX,Dallas,187.0,,,0.0
+2026-w52,2026-12-22,7431700,Utah Jazz at New York Knicks,2026-12-23 19:30:00,Madison Square Garden,New York,312.0,,,0.0
