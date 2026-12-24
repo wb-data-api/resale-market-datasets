@@ -21,6 +21,7 @@ Open weekly datasets for **secondary ticketing** (compatible with Vivid Seats pu
 | Week | GitHub Mirror | Canonical Hub |
 | --- | --- | --- |
 | `2026-w52` | [2026-W52 Secondary Ticket Floor Price Index (US Events)](reports/2026-w52-secondary-ticket-price-index.md) | [Web Report](https://resaledataapi.com/reports/2026-w52-secondary-ticket-price-index/) |
+| `2026-w52` | [Zero-502 API Gateways: Redis Singleflight & Stale-If-Error Patterns](reports/2026-w52-redis-singleflight-stale-if-error-api-gateway.md) | [Web Report](https://resaledataapi.com/reports/2026-w52-redis-singleflight-stale-if-error-api-gateway/) |
 
 ## License & Disclaimer
 Datasets are provided under CC BY 4.0 with attribution to [ResaleDataAPI](https://resaledataapi.com/). ResaleDataAPI is an independent technical provider accessing publicly available catalog endpoints; it is not affiliated with, endorsed by, or sponsored by Vivid Seats or Whatnot.

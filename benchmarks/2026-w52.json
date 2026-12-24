@@ -1,29 +1,29 @@
 {
   "week_id": "2026-w52",
-  "generated_date": "2026-12-22",
+  "generated_date": "2026-12-24",
   "latency_benchmark": {
     "all": {
-      "count": 48,
+      "count": 1426,
       "cache_hit_pct": 0.0,
-      "p50_ms": 751,
-      "p95_ms": 1137,
-      "avg_uncached_ms": 743.1,
+      "p50_ms": 520,
+      "p95_ms": 1093,
+      "avg_uncached_ms": 574.9,
       "avg_cached_ms": null
     },
     "vivid_seats": {
-      "count": 24,
+      "count": 713,
       "cache_hit_pct": 0.0,
-      "p50_ms": 878,
-      "p95_ms": 979,
-      "avg_uncached_ms": 893.0,
+      "p50_ms": 576,
+      "p95_ms": 1075,
+      "avg_uncached_ms": 659.0,
       "avg_cached_ms": null
     },
     "whatnot": {
-      "count": 24,
+      "count": 713,
       "cache_hit_pct": 0.0,
-      "p50_ms": 515,
-      "p95_ms": 1137,
-      "avg_uncached_ms": 593.2,
+      "p50_ms": 407,
+      "p95_ms": 1097,
+      "avg_uncached_ms": 490.9,
       "avg_cached_ms": null
     },
     "mcp": {
